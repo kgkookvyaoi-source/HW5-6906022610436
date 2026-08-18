@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #121624;
+}
+
+/* Header & Banner Images */
+header img, footer img {
+    width: 100%;
+    display: block;
+}
+
+/* Navigation Bar */
+.top-menu {
+    background-color: #7bc4f4;
+    padding: 10px 20px;
+}
+
+.top-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.top-menu a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* Main Layout (CSS Grid) */
+.main-layout {
+    display: grid;
+    grid-template-columns: 2.2fr 1fr; /* แบ่งคอลัมน์ซ้ายกว้างกว่าฝั่งขวา */
+    gap: 15px;
+    padding: 15px;
+    background-color: #ffffff;
+}
+
+/* คอลัมน์ซ้าย */
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card1, .card2, .card3 {
+    background-color: #7bc4f4;
+    padding: 15px;
+    border-radius: 2px;
+    height: 100%;
+}
+
+.card1 h2, .card2 h2 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.card1 p, .card2 p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.shop-img, .map-img {
+    width: 50%;
+    height: auto;
+    display: block;
+    border-radius: 1px;
+}
+
+/* คอลัมน์ขวา (Form) */
+.rigth-column {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    height: auto;
+}
+
+.form-group {
+    margin-bottom: 8px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ffffff;
+    border-radius: 2px;
+    outline: none;
+}
+
+.gender label {
+    font-size: 8px;
+    font-weight: bold;
+}
+
+
+.radio1, .box {
+    display: flex;
+    gap: 10px;
+    font-size: 0.8rem;
+    margin: 6px 0;
+}
+.radio1{
+    display: flex;
+}
+
+.checkbox-single {
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #00008b;
+    color: #ffffff;
+    border: none;
+    padding: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.privacy-text {
+    font-size: 0.7rem;
+    color: #555555;
+    margin-top: 6px;
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product</title>
+    <link rel="stylesheet" href="css/gridstyle.css">
+</head>
+<body>
+    <header>
+        <div>
+        <img src="images/header.jpg" alt="logo">
+        </div>
+    </header>
+   
+    <nav class="top-menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">products</a></li>
+        </ul>
+    </nav>
+    
+    <main class="main-layout">
+         <div class="left-column">
+            <section class="card1">
+                <h2>Our Catalog</h2>
+                <p>Browse products and details below.</p>
+                <img src="images/product1.jpg" class="shop-img" alt="shop">
+            </section>
+
+            <section class="card2">
+                <h2>Product Name</h2>
+                <p>Short description, price, and actions (add to cart, view details)</p>
+                <img src="images/product2.jpg" class="map-img" alt="map">
+            </section>
+        </div>
+    
+
+        <div class="rigth-column">
+             <aside class="card3">
+                <h3>สมัครสมาชิก</h3>
+                <br>
+                <form class="apply-form">
+                    <div class="form-group">
+                        <label for="aname">ชื่อ</label>
+                        <input type="text" id="aname" placeholder="ชื่อจริง">
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <label for="lname">นามสกุล</label>
+                        <input type="text" id="lname" placeholder="นามสกุล">
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <label for="email">อีเมล</label>
+                        <input type="text" id="email" placeholder="example@domain.com">
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <label for="pass">รหัสผ่าน</label>
+                        <input type="text" id="pass" placeholder="อย่างน้อย 8 ตัวอักษร">
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <label for="cpass">ยืนยันรหัสผ่าน</label>
+                        <input type="text" id="cpass" placeholder="ยืนยันรหัสผ่าน">
+                    </div>
+                    <br>
+                     <div class="form-group">
+                        <label for="phon">เบอร์โทรศัพท์</label>
+                        <input type="text" id="phon" placeholder="083-xxx-xxxx">
+                    </div>
+                    <br>
+                    <div class="gender-group">
+                        <label>เพศ</label>
+                        <br>
+                        <input type="radio" name="gander">
+                        ชาย
+                        <br>
+                        <input type="radio" name="gander">
+                        หญิง
+                        <br>
+                        <input type="radio" name="gander">
+                        ไม่ระบุ
+                    </div>
+                    <br>
+                        <div class="box">
+                            <label><input type="checkbox" name="box1" value="news">รับข่าวสาร</label>
+                            <label><input type="checkbox" name="box2" value="pro">โปรโมชั่น</label>
+                            <label><input type="checkbox" name="box3" value="other">กิจกรรม</label>
+                        </div>
+                        <br>
+                    <div class="from-group">
+                        <label for="mamber-type">ประเภทสมาชิก</label>
+                        <br>
+                        <select id="mamber-type">
+                            <option value="" disabled selected>-- เลือกประเภทสมาชิก --</option>
+                            <br>
+                            <option value="normal">ธรรมดา</option>
+                            <br>
+                            <option value="vip">VIP</option>
+                            <br>
+                            <option value="premium">PREMIUM</option>
+                        </select>
+                    </div>
+                    <br>
+                    <div class="checkbox-single">
+                        <label><input type="checkbox" required>ยอมรับข้อกำหนดและเงื่อนไข</label>
+                    </div>
+                    <br>
+                    <button type="submit" class="btn-submit">สมัครสมาชิก</button>
+                    <p>เราจะเก็บข้อมูลของคุณเป็นความลับ</p>
+                   
+                
+                </form>
+            </aside>
+        </div>
+    </main>
+       
+        <footer>
+            <div>
+                <img src="images/footer.jpg" alt="payfooter">
+            </div>
+        </footer>
+
+</body>
+</html>
